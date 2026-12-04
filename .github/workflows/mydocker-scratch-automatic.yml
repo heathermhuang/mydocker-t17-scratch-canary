@@ -28,16 +28,16 @@ jobs:
     name: Twelve cases and two-zero cleanup
     if:
       github.actor_id == '2759991' && github.ref == 'refs/heads/main' &&
-      inputs.candidate_sha == '4563e5e9de6ff31bc49adf489358f3868d10a68b'
+      inputs.candidate_sha == '7248ab910ad4dbbeb078bfddff0b1f7989c747c7'
     environment: mydocker-scratch-automation
     runs-on: ubuntu-latest
     timeout-minutes: 50
     env:
       GITHUB_TOKEN: ${{ github.token }}
       SOURCE_KEY: ${{ secrets.MYDOCKER_SCRATCH_SOURCE_KEY }}
-      EXPECTED_SOURCE_SHA: 4563e5e9de6ff31bc49adf489358f3868d10a68b
-      EXPECTED_SOURCE_DIGEST: 3057fdd4788c66162b298b63e92e7bc2cb78f9c5f8b82440fa9cd4fd522ef2ec
-      EXPECTED_PACKAGE_DIGEST: f5c2b2a186d9d5112169bdb4922b1c77968977846d1d217f5fc60a581ba721f9
+      EXPECTED_SOURCE_SHA: 7248ab910ad4dbbeb078bfddff0b1f7989c747c7
+      EXPECTED_SOURCE_DIGEST: 2e81b69346aab9ade93f04a75126393d2dc842a3145a667024e679958f1916c7
+      EXPECTED_PACKAGE_DIGEST: dca5ff9feb0a2967a987c1d1983348feef2d91f9b48b26d95100066e9dc3a48e
       CANDIDATE_SHA: ${{ inputs.candidate_sha }}
       PARENT_RUN_ID: ${{ inputs.parent_run_id }}
       NONCE: ${{ inputs.nonce }}
