@@ -37,7 +37,7 @@ jobs:
       SOURCE_KEY: ${{ secrets.MYDOCKER_SCRATCH_SOURCE_KEY }}
       EXPECTED_SOURCE_SHA: 4563e5e9de6ff31bc49adf489358f3868d10a68b
       EXPECTED_SOURCE_DIGEST: 3057fdd4788c66162b298b63e92e7bc2cb78f9c5f8b82440fa9cd4fd522ef2ec
-      EXPECTED_PACKAGE_DIGEST: 84ebfcd7cb0a24d29312ce5b32e69f652a6aaecd627a44cae4b20df04760445e
+      EXPECTED_PACKAGE_DIGEST: f5c2b2a186d9d5112169bdb4922b1c77968977846d1d217f5fc60a581ba721f9
       CANDIDATE_SHA: ${{ inputs.candidate_sha }}
       PARENT_RUN_ID: ${{ inputs.parent_run_id }}
       NONCE: ${{ inputs.nonce }}
